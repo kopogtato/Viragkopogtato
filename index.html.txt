@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Száraz Virágos Ajtókopogtatók</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#fff7f2;
+    color:#333;
+}
+header{
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1526045612212-70caf35c14df") center/cover;
+    color:white;
+    text-align:center;
+    padding:110px 20px;
+}
+header h1{font-size:3rem;}
+header p{font-size:1.2rem;}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    text-align:center;
+    font-size:2.2rem;
+    color:#a44b6f;
+    margin-bottom:40px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    overflow:hidden;
+    text-align:center;
+}
+
+.product img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.product h3{
+    margin:15px 0 5px;
+}
+
+.price{
+    color:#d16c8f;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+.order-btn{
+    display:inline-block;
+    margin:15px 0 25px;
+    padding:12px 25px;
+    background:#f08bb4;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    transition:0.3s;
+}
+.order-btn:hover{
+    background:#d66b95;
+}
+
+.about{
+    text-align:center;
+    font-size:1.1rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.contact{
+    background:#a44b6f;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer{
+    background:#7b3550;
+    color:#eee;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Száraz Virágos Ajtókopogtatók</h1>
+<p>Színes, vidám és tartós kopogtatók – készen, azonnal elérhetők</p>
+</header>
+
+<section>
+<h2>Termékeink</h2>
+
+<div class="gallery">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914">
+<h3>Tavaszi Színes Kopogtató</h3>
+<p class="price">18 000 Ft</p>
+<a class="order-btn"
+href="mailto:galkrisztina37@gmail.com?subject=Rendelés%20-%20Tavaszi%20Kopogtató&body=Szeretném%20megrendelni%20a%20Tavaszi%20Színes%20Kopogtatót.%0A%0ANév:%0ACím:%0ATelefonszám:">
+Megrendelem
+</a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+<h3>Nyári Virágos Kopogtató</h3>
+<p class="price">18 000 Ft</p>
+<a class="order-btn"
+href="mailto:galkrisztina37@gmail.com?subject=Rendelés%20-%20Nyári%20Kopogtató&body=Szeretném%20megrendelni%20a%20Nyári%20Virágos%20Kopogtatót.%0A%0ANév:%0ACím:%0ATelefonszám:">
+Megrendelem
+</a>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed">
+<h3>Pasztell Kopogtató</h3>
+<p class="price">18 000 Ft</p>
+<a class="order-btn"
+href="mailto:galkrisztina37@gmail.com?subject=Rendelés%20-%20Pasztell%20Kopogtató&body=Szeretném%20megrendelni%20a%20Pasztell%20Kopogtatót.%0A%0ANév:%0ACím:%0ATelefonszám:">
+Megrendelem
+</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Rólunk</h2>
+<p class="about">
+Minden kopogtató gondosan, szeretettel készül száraz virágokból.
+A termékek készen vannak, azonnal rendelhetők, egyedi rendelést nem vállalunk.
+</p>
+</section>
+
+<section class="contact">
+<h2>Kapcsolat</h2>
+<p>📧 galkrisztina37@gmail.com</p>
+<p>📦 Szállítás megbeszélés szerint</p>
+</section>
+
+<footer>
+© 2026 Száraz Virágos Ajtókopogtatók
+</footer>
+
+</body>
+</html>
